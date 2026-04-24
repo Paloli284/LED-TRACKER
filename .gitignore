@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+env/
+
+.DS_Store
+Thumbs.db
+
+.idea/
+.vscode/
+
+*.log
+
+# Large local video files (do not commit)
+*.mp4
+*.mov
+videos/
